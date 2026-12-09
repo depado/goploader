@@ -2,7 +2,7 @@ module github.com/Depado/goploader
 
 go 1.26.10
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	dario.cat/mergo v1.0.2
