@@ -20,7 +20,7 @@ platformdirs==4.14.10
 Pygments==2.21.0
 pymdown-extensions==13.1.2
 python-dateutil==4.0.0
-PyYAML==6.0.4
+PyYAML==6.0.5
 pyyaml_env_tag==1.1
 regex==2026.12.10
 requests==2.34.2
