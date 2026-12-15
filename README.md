@@ -1,15 +1,12 @@
 # goploader
 
-[![forthebadge](https://forthebadge.com/images/badges/made-with-go.svg)](https://forthebadge.com)[![forthebadge](https://forthebadge.com/images/badges/contains-technical-debt.svg)](https://forthebadge.com)[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com)
-
 ![Go Version](https://img.shields.io/badge/go-1.18-brightgreen.svg)
-[![Go Report Card](https://goreportcard.com/badge/github.com/depado/goploader)](https://goreportcard.com/report/github.com/depado/goploader)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/depado/goploader/blob/master/LICENSE)
-[![Say Thanks!](https://img.shields.io/badge/Say%20Thanks-!-1EAEDB.svg)](https://saythanks.io/to/depado)
 
 > [!WARNING]  
-> This repository is maintained as is but most of the tech used for this project
-> is now outdated. Use at your own risk. 
+> This repository is now archived and no longer maintained. Most of the tech used
+> for this project is now outdated and can pose security risks. You're welcome 
+> to fork the repo if you want to keep it alive and maintain it.
 
 ## Introduction
 
